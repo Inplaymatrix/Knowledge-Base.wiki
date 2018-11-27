@@ -1,7 +1,7 @@
 ## IMONE & KERYX
 * [IMONE API](https://github.com/Inplaymatrix/IMONE-API/wiki)
 * [IMONE Backoffice](https://github.com/Inplaymatrix/IMONE-Backoffice/wiki)
-* [KERYX API](https://github.com/Inplaymatrix/KERYX-API/wiki/KERYX-API
+* [KERYX API](https://github.com/Inplaymatrix/KERYX-API/wiki/KERYX-API)
 * [KERYX Backoffice](https://github.com/Inplaymatrix/KERYX-Backoffice/wiki)
 
 ## Sportsbook / Esportbull & Direct Product
